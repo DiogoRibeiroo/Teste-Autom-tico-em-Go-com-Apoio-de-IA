@@ -1,0 +1,9 @@
+# Binário compilado do módulo
+/wordcount
+
+# Artefatos de teste/cobertura
+*.test
+*.out
+
+# Configuração local de ferramentas (não faz parte da entrega)
+.claude/
